@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For My Love ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Floating Hearts Background -->
+<div class="heart-bg"></div>
+
+<!-- Background Music -->
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Music Button -->
+<button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+<!-- Fireworks -->
+<div id="fireworks"></div>
+
+<div class="container">
+
+    <!-- PAGE 1 -->
+    <section class="card active">
+        <h1>Hi Love ❤️</h1>
+        <p class="message">
+            I made something special<br>
+            <span class="highlight-text">just for you 💕</span>
+        </p>
+        <button onclick="start()">Click to continue</button>
+    </section>
+
+    <!-- PAGE 2 -->
+    <section class="card">
+        <h1>The Day You Entered My Life</h1>
+        <p class="message">
+            Everything became brighter.<br>
+            <span class="highlight-text">Every smile felt warmer.</span><br>
+            My heart found its home.
+        </p>
+        <button onclick="next()">Continue</button>
+    </section>
+
+    <!-- PAGE 3 -->
+    <section class="card">
+        <h1>You Are My Forever 💖</h1>
+        <p class="message">
+            In every moment,<br>
+            <span class="highlight-text">in every dream,</span><br>
+            it’s always you.
+        </p>
+        <button onclick="next()">One last thing…</button>
+    </section>
+
+    <!-- PROPOSAL -->
+    <section class="card proposal">
+        <h1>💍 My Heart Asks 💍</h1>
+        <p class="big-text highlight">
+            Will you be my<br>
+            <span class="highlight-text">Valentine & Forever?</span> ❤️
+        </p>
+
+        <div class="btn-group">
+            <button class="yes" onclick="yes()">YES ❤️</button>
+            <button class="no" onmouseover="moveNo()">NO 🙈</button>
+        </div>
+    </section>
+
+    <!-- FINAL -->
+    <section class="card">
+        <h1>🎉 She Said YES 🎉</h1>
+        <p class="message">
+            My heart chose you.<br>
+            <span class="highlight-text">Forever starts today ❤️</span>
+        </p>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
